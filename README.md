@@ -3,3 +3,4 @@ Overview
   It addresses the challenge of widespread content misappropriation by automating the creation of DMCA takedown notices. 
   Users input infringing asset details, and the system leverages Gemini AI to instantly generate a formal, legally structured notice. 
   This solution empowers rights holders to proactively protect intellectual property and manage digital asset integrity efficiently.
+hello sir
